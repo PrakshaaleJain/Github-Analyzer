@@ -7,7 +7,7 @@ skills, engineering maturity, and career trajectory.
 Rather than treating LLMs as text generators, this system integrates them into a 
 structured data pipeline to produce measurable developer intelligence.
 
-Demo video [text](https://youtu.be/OLRlYm4zzXM)
+Demo video [Youtube](https://youtu.be/OLRlYm4zzXM)
 
 
 ## Executive Summary
