@@ -1,0 +1,10 @@
+Phase 0 (2025–2025):
+- Avg repos/year: 9.0
+- Avg stars: 0.22
+- Avg repo size (KB): 4570.56
+- Language entropy: 0.45
+Phase 1 (2026–2026):
+- Avg repos/year: 1.0
+- Avg stars: 0.0
+- Avg repo size (KB): 10100.0
+- Language entropy: 0.09

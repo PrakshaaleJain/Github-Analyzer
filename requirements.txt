@@ -1,0 +1,13 @@
+requests 
+pandas 
+python-dotenv
+PyGithub
+pyarrow
+keybert 
+sentence-transformers 
+transformers 
+accelerate 
+bitsandbytes
+umap-learn
+streamlit
+plotly
